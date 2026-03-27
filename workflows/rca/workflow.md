@@ -1,4 +1,4 @@
-# Root Cause Analysis Workflow
+# RCA Workflow
 
 ## 1. Incident Summary
 - What happened?

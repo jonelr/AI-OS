@@ -1,4 +1,4 @@
-# SAP Basis Troubleshooting Workflow
+# Basis Workflow
 
 ## 1. Summarize the Issue
 - Symptoms

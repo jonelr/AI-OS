@@ -1,4 +1,4 @@
-# Leadership Communication Workflow
+# Leadership Workflow
 
 ## 1. Context Summary
 - What is happening?
